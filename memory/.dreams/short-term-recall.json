@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "updatedAt": "2026-06-22T04:07:29.185Z",
+  "entries": {
+    "memory:memory/2026-06-22.md:1:9": {
+      "key": "memory:memory/2026-06-22.md:1:9",
+      "path": "memory/2026-06-22.md",
+      "startLine": 1,
+      "endLine": 9,
+      "source": "memory",
+      "snippet": "## 02:30 — Wizard conectar / Tavily - Jonathan enviou chave Tavily no grupo Telegram. - Chave salva em `.env` como `TAVILY_API_KEY` e validada com HTTP 200. - Tentativa de apagar a mensagem do grupo falhou (`message can't be deleted`). - `openclaw secrets reload` falhou com `pairing required`; busca web testada via ferramenta e funcionou. - Próximo passo: GitHub token para backup privado.",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7418556809425354,
+      "maxScore": 0.38803942203521724,
+      "firstRecalledAt": "2026-06-22T04:00:59.396Z",
+      "lastRecalledAt": "2026-06-22T04:07:29.185Z",
+      "queryHashes": [
+        "e050a7419903",
+        "12ec504b14fc"
+      ],
+      "recallDays": [
+        "2026-06-22"
+      ],
+      "conceptTags": [
+        "backup",
+        "tavily-api-key",
+        "wizard",
+        "conectar",
+        "tavily",
+        "jonathan",
+        "enviou",
+        "chave"
+      ]
+    }
+  }
+}
