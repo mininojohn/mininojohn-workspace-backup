@@ -492,3 +492,20 @@ Atualizado em 2026-06-22T04:07:00Z.
 - seguranca: mensagem Telegram com token apagada; `.env` protegido em `.gitignore`; backup do `.env` criado antes da alteração.
 - secrets_reload: bloqueado por `pairing required` / scope upgrade pending approval no Gateway local.
 - awaiting: confirm_backup_workspace_github
+
+## Backup Workspace GitHub ativado
+
+Atualizado em 2026-06-22T04:14:00Z.
+
+- backup_active: true
+- backup_repo: https://github.com/mininojohn/mininojohn-workspace-backup
+- backup_repo_private: true
+- backup_branch: main
+- backup_remote: backup
+- backup_cron_job_id: aba54cdc-294c-4d7a-99cc-4db63b3f795c
+- backup_cron_schedule: 03:00 BRT diariamente (`0 3 * * *`, `America/Sao_Paulo`)
+- first_backup_push: concluído com sucesso em 2026-06-22T04:13Z
+- security: `.env` ignorado e não rastreado; token GitHub fica apenas no `.env` local.
+- onboarding_current_step: 5
+- active_wizard: wizard-conectar
+- awaiting: chromium_optional_or_finish_step_5

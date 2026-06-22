@@ -38,3 +38,9 @@ Estrutura mínima:
 - Mudar padrão de organização.
 
 Sem TOOLS.md monolítico. Cada pasta documenta a si mesma.
+## Skills operacionais ativas
+
+| Skill | Função | Status |
+|---|---|---|
+| backup-workspace-github | Backup diário do workspace para GitHub privado | ativo |
+
