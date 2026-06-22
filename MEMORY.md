@@ -509,3 +509,16 @@ Atualizado em 2026-06-22T04:14:00Z.
 - onboarding_current_step: 5
 - active_wizard: wizard-conectar
 - awaiting: chromium_optional_or_finish_step_5
+
+## Starter Kit — Chromium validado / passo 5 concluído
+
+Atualizado em 2026-06-22T04:15:00Z.
+
+- active_wizard: wizard-conectar
+- onboarding_current_step: 5
+- chromium_available: true
+- chromium_path: /usr/bin/chromium
+- chromium_version: 148.0.7778.178
+- browser_smoke_test: abriu `https://example.com/` e snapshot retornou `Example Domain`
+- integracoes_status: Tavily Search conectado; GitHub backup ativo; Chromium validado.
+- awaiting: next_onboarding_step
