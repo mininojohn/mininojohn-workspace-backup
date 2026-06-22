@@ -522,3 +522,16 @@ Atualizado em 2026-06-22T04:15:00Z.
 - browser_smoke_test: abriu `https://example.com/` e snapshot retornou `Example Domain`
 - integracoes_status: Tavily Search conectado; GitHub backup ativo; Chromium validado.
 - awaiting: next_onboarding_step
+
+## Starter Kit — primeira vitória concluída
+
+Atualizado em 2026-06-22T04:28:00Z.
+
+- active_wizard: primeira-vitoria
+- onboarding_current_step: 6
+- first_win_completed: true
+- artefato: roteiro de vídeo produto para TikTok Shop
+- produto: Vitaminas B6 | B9 | B12 + Complexo B Always Fit
+- arquivo: `content/drafts/primeira-vitoria-video-produto-2026-06-22.md`
+- validação: arquivo salvo e inspecionado com `wc -c` + primeiras linhas; tamanho 5109 bytes.
+- jornada_status: passos 1-6 concluídos; resta pergunta-âncora do passo 6 e convite final/arquivamento se desejado.
