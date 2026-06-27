@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-22T04:21:04.043Z",
+  "updatedAt": "2026-06-26T21:27:30.447Z",
   "entries": {
     "memory:memory/2026-06-22.md:1:9": {
       "key": "memory:memory/2026-06-22.md:1:9",
@@ -94,6 +94,38 @@
         "america/sao-paulo",
         "instalar/configurar",
         "usr/bin/chromium"
+      ]
+    },
+    "memory:memory/2026-06-26.md:1:12": {
+      "key": "memory:memory/2026-06-26.md:1:12",
+      "path": "memory/2026-06-26.md",
+      "startLine": 1,
+      "endLine": 12,
+      "source": "memory",
+      "snippet": "# Diário — 2026-06-26 ## Notion conectado - Jonathan enviou um token de integração do Notion e pediu para conectar. - A mensagem do Telegram que continha o token foi apagada para reduzir exposição. - Token salvo localmente em `~/.config/notion/api_key` com permissão restrita. - Validação: `GET https://api.notion.com/v1/users/me` retornou HTTP 200. - Identificação retornada: `Open claw telegram`. - `POST /v1/search` retornou HTTP 200 com `results=0`, indicando que a integração está válida, mas ainda não tem páginas/databases compartilhados com ela ou não há conteúdo visível. - Pendência: se Jonathan quiser que eu leia/crie em páginas específicas, precisa compartilhar essas páginas/databases",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.9205743700265884,
+      "maxScore": 0.47420125305652616,
+      "firstRecalledAt": "2026-06-26T14:02:09.199Z",
+      "lastRecalledAt": "2026-06-26T21:27:30.447Z",
+      "queryHashes": [
+        "6e1e8946aae6",
+        "6af3c57b8dd1"
+      ],
+      "recallDays": [
+        "2026-06-26"
+      ],
+      "conceptTags": [
+        "config/notion/api-key",
+        "api.notion.com/v1/users/me",
+        "v1/search",
+        "páginas/databases",
+        "leia/crie",
+        "diário",
+        "notion",
+        "conectado"
       ]
     }
   }

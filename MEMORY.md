@@ -535,3 +535,14 @@ Atualizado em 2026-06-22T04:28:00Z.
 - arquivo: `content/drafts/primeira-vitoria-video-produto-2026-06-22.md`
 - validação: arquivo salvo e inspecionado com `wc -c` + primeiras linhas; tamanho 5109 bytes.
 - jornada_status: passos 1-6 concluídos; resta pergunta-âncora do passo 6 e convite final/arquivamento se desejado.
+
+## Notion conectado
+
+Atualizado em 2026-06-26T13:56Z.
+
+- notion_connected: true
+- token_location: `~/.config/notion/api_key`
+- validação: Notion API `/v1/users/me` retornou HTTP 200.
+- integration_name: `Open claw telegram`
+- search_visibility: `/v1/search` retornou HTTP 200 com `results=0`; integração válida, mas sem páginas/databases visíveis até que sejam compartilhados com ela no Notion.
+- segurança: mensagem Telegram com token foi apagada.
