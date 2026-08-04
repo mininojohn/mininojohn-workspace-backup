@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-26T21:27:30.447Z",
+  "updatedAt": "2026-08-04T18:16:56.751Z",
   "entries": {
     "memory:memory/2026-06-22.md:1:9": {
       "key": "memory:memory/2026-06-22.md:1:9",
@@ -41,18 +41,20 @@
       "endLine": 27,
       "source": "memory",
       "snippet": "## 02:30 — Wizard conectar / Tavily - Jonathan enviou chave Tavily no grupo Telegram. - Chave salva em `.env` como `TAVILY_API_KEY` e validada com HTTP 200. - Tentativa de apagar a mensagem do grupo falhou (`message can't be deleted`). - `openclaw secrets reload` falhou com `pairing required`; busca web testada via ferramenta e funcionou. - Próximo passo: GitHub token para backup privado. ## 04:07 — Wizard conectar / GitHub token - Jonathan enviou GitHub PAT classic no Telegram direto. - Mensagem com token foi apagada com sucesso pelo bot do Telegram. - Token validado na API GitHub com HTTP 200; usuário GitHub: `mininojohn`. - `.env` recebeu `GITHUB_TOKEN`; backup pré-alteração salvo em",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.4598679184913635,
+      "totalScore": 0.8847667872905731,
       "maxScore": 0.4598679184913635,
       "firstRecalledAt": "2026-06-22T04:21:04.043Z",
-      "lastRecalledAt": "2026-06-22T04:21:04.043Z",
+      "lastRecalledAt": "2026-08-04T18:16:56.751Z",
       "queryHashes": [
-        "f55c6d3ff64e"
+        "f55c6d3ff64e",
+        "af8454662b4e"
       ],
       "recallDays": [
-        "2026-06-22"
+        "2026-06-22",
+        "2026-08-04"
       ],
       "conceptTags": [
         "backup",
@@ -72,18 +74,20 @@
       "endLine": 39,
       "source": "memory",
       "snippet": "- Git local inicializado no workspace com remote `backup` e branch `main`. - `.gitignore` reforçado para proteger `.env`, `.env.local`, `.env.*.local`, `*.key`, `*.pem`, `*-credentials.json`, `.tmp-*`. - Primeiro backup manual concluído com push para `backup/main`. - Verificação: `.env` ignorado e não rastreado pelo git. - Cron diário criado: `backup-workspace-github`, 03:00 BRT (`0 3 * * *`, `America/Sao_Paulo`), job `aba54cdc-294c-4d7a-99cc-4db63b3f795c`. - Alertas de falha configurados para Telegram do Jonathan. ## 04:15 — Chromium validado - Jonathan autorizou instalar/configurar Chromium opcional do passo 5. - Detecção mostrou Chromium já instalado: `/usr/bin/chromium`, versão `148.0.",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.35589952170848843,
-      "maxScore": 0.35589952170848843,
+      "totalScore": 0.7235333532094954,
+      "maxScore": 0.36763383150100704,
       "firstRecalledAt": "2026-06-22T04:21:04.043Z",
-      "lastRecalledAt": "2026-06-22T04:21:04.043Z",
+      "lastRecalledAt": "2026-08-04T18:16:56.751Z",
       "queryHashes": [
-        "f55c6d3ff64e"
+        "f55c6d3ff64e",
+        "af8454662b4e"
       ],
       "recallDays": [
-        "2026-06-22"
+        "2026-06-22",
+        "2026-08-04"
       ],
       "conceptTags": [
         "backup",
